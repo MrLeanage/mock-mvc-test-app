@@ -4,6 +4,10 @@
 
 A Spring Boot example for exploring web-layer testing with Mock MVC.
 
+## Project Purpose
+
+Demonstrate how developers can verify Spring MVC HTTP controller behavior using MockMvc and automated tests without relying on a separately deployed application.
+
 ## Stack
 - Java 17
 - Spring Boot 3.0.4 and Spring Web
